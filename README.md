@@ -1,6 +1,8 @@
 # Cyclistic Bike-Share Analysis
 **Google Data Analytics Capstone | Taj Hussain | 2026**
 
+📊 [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/tajammul.hussain4803/viz/CyclisticBike-ShareAnalysis_17827531772610/CyclisticBikeShareAnalysis)
+
 ## Business Task
 Cyclistic wants to convert casual riders into annual members. This analysis answers: **How do annual members and casual riders use Cyclistic bikes differently?**
 
@@ -28,4 +30,3 @@ Cyclistic wants to convert casual riders into annual members. This analysis answ
 ## Files
 - `cyclistic_analysis.ipynb` — full analysis notebook
 - `charts/` — generated visualizations
-- `Cyclistic Bike-Share Analysis.twbx` — Tableau workbook
